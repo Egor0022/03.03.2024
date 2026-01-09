@@ -1,0 +1,67 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f0f0;
+}
+
+
+.smiley {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  background: #ffeb3b;
+  border-radius: 50%;
+}
+
+.eye {
+  position: absolute;
+  top: 45px;
+  width: 20px;
+  height: 20px;
+  background: #000;
+  border-radius: 50%;
+  animation: blink 4s infinite;
+}
+
+.eye.left {
+  left: 40px;
+}
+
+.eye.right {
+  right: 40px;
+}
+
+
+.mouth {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  width: 60px;
+  height: 30px;
+  border-bottom: 5px solid #000;
+  border-radius: 0 0 50px 50px;
+  transform: translateX(-50%);
+  animation: smile 4s infinite;
+}
+
+
+@keyframes blink {
+  0%, 95%, 100% {
+    transform: scaleY(1);
+  }
+  97% {
+    transform: scaleY(0.1);
+  }
+}
+
+
+@keyframes smile {
+  0%, 100% {
+    width: 60px;
+  }
+  50% {
+    width: 80px;
+  }
+}
